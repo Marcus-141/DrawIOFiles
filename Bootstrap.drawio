@@ -910,7 +910,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="Copy of Page-5" id="9x1vNLXB27gRFrK1mxuv">
-    <mxGraphModel dx="3174" dy="2463" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="4838" dy="2931" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="T1Xj0U5oFEmTy5JKM3mb-0" />
         <mxCell id="T1Xj0U5oFEmTy5JKM3mb-1" parent="T1Xj0U5oFEmTy5JKM3mb-0" />
@@ -927,7 +927,7 @@
           <mxGeometry height="70" width="110" x="40" y="1160" as="geometry" />
         </mxCell>
         <mxCell id="IFUoCI4UBVyAHxuj8HLz-113" parent="T1Xj0U5oFEmTy5JKM3mb-3" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" value="Displays job status and progress" vertex="1">
-          <mxGeometry height="70" width="110" x="40" y="1770" as="geometry" />
+          <mxGeometry height="70" width="110" x="40" y="1900" as="geometry" />
         </mxCell>
         <mxCell id="IFUoCI4UBVyAHxuj8HLz-137" parent="T1Xj0U5oFEmTy5JKM3mb-3" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" value="Show Resume/Restart action when applicable" vertex="1">
           <mxGeometry height="70" width="110" x="40" y="1610" as="geometry" />
