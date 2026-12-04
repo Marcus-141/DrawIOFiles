@@ -915,10 +915,10 @@
         <mxCell id="T1Xj0U5oFEmTy5JKM3mb-0" />
         <mxCell id="T1Xj0U5oFEmTy5JKM3mb-1" parent="T1Xj0U5oFEmTy5JKM3mb-0" />
         <mxCell id="T1Xj0U5oFEmTy5JKM3mb-2" parent="T1Xj0U5oFEmTy5JKM3mb-1" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;startSize=20;html=1;" value="Bootstrap Backend Process Flow" vertex="1">
-          <mxGeometry height="2180" width="1710" x="230" y="250" as="geometry" />
+          <mxGeometry height="2010" width="1710" x="240" y="190" as="geometry" />
         </mxCell>
         <mxCell id="T1Xj0U5oFEmTy5JKM3mb-3" parent="T1Xj0U5oFEmTy5JKM3mb-2" style="swimlane;startSize=20;html=1;" value="JustGO Admin Portal" vertex="1">
-          <mxGeometry height="2160" width="182.5" y="20" as="geometry" />
+          <mxGeometry height="1990" width="182.5" y="20" as="geometry" />
         </mxCell>
         <mxCell id="IFUoCI4UBVyAHxuj8HLz-76" parent="T1Xj0U5oFEmTy5JKM3mb-3" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" value="User selects bootstrap action" vertex="1">
           <mxGeometry height="70" width="110" x="40" y="195" as="geometry" />
@@ -933,7 +933,7 @@
           <mxGeometry height="70" width="110" x="40" y="1610" as="geometry" />
         </mxCell>
         <mxCell id="T1Xj0U5oFEmTy5JKM3mb-6" parent="T1Xj0U5oFEmTy5JKM3mb-2" style="swimlane;startSize=20;html=1;" value="JustGO Backend" vertex="1">
-          <mxGeometry height="2160" width="1287.5" x="182.5" y="20" as="geometry" />
+          <mxGeometry height="1990" width="1287.5" x="182.5" y="20" as="geometry" />
         </mxCell>
         <mxCell id="IFUoCI4UBVyAHxuj8HLz-41" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-6" source="T1Xj0U5oFEmTy5JKM3mb-9" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="IFUoCI4UBVyAHxuj8HLz-40" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -1185,7 +1185,7 @@
           <mxGeometry height="60" width="120" x="1127.5" y="1610" as="geometry" />
         </mxCell>
         <mxCell id="T1Xj0U5oFEmTy5JKM3mb-46" parent="T1Xj0U5oFEmTy5JKM3mb-2" style="swimlane;startSize=20;html=1;" value="RabbitMQ" vertex="1">
-          <mxGeometry height="2160" width="240" x="1470" y="20" as="geometry" />
+          <mxGeometry height="1990" width="240" x="1470" y="20" as="geometry" />
         </mxCell>
         <mxCell id="IFUoCI4UBVyAHxuj8HLz-141" parent="T1Xj0U5oFEmTy5JKM3mb-46" style="whiteSpace=wrap;html=1;" value="Consumes message and return RES/ACK to backend" vertex="1">
           <mxGeometry height="60" width="120" x="70" y="1130" as="geometry" />
