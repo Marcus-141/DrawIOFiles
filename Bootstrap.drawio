@@ -708,7 +708,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="Copy of Page-5" id="9x1vNLXB27gRFrK1mxuv">
-    <mxGraphModel dx="4838" dy="2931" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="T1Xj0U5oFEmTy5JKM3mb-0" />
         <mxCell id="T1Xj0U5oFEmTy5JKM3mb-1" parent="T1Xj0U5oFEmTy5JKM3mb-0" />
@@ -982,6 +982,12 @@
         <mxCell id="IFUoCI4UBVyAHxuj8HLz-151" parent="T1Xj0U5oFEmTy5JKM3mb-6" style="whiteSpace=wrap;html=1;" value="Generate JSON and publish continuation batch to RMQ&amp;nbsp;" vertex="1">
           <mxGeometry height="60" width="120" x="1127.5" y="1610" as="geometry" />
         </mxCell>
+        <mxCell id="JO1HCIzdmvz0CjKBsryR-2" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-6" source="JO1HCIzdmvz0CjKBsryR-0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IFUoCI4UBVyAHxuj8HLz-120">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JO1HCIzdmvz0CjKBsryR-0" parent="T1Xj0U5oFEmTy5JKM3mb-6" style="whiteSpace=wrap;html=1;" value="Receives RES from RabbitMQ" vertex="1">
+          <mxGeometry height="60" width="120" x="747.5" y="1245" as="geometry" />
+        </mxCell>
         <mxCell id="T1Xj0U5oFEmTy5JKM3mb-46" parent="T1Xj0U5oFEmTy5JKM3mb-2" style="swimlane;startSize=20;html=1;" value="RabbitMQ" vertex="1">
           <mxGeometry height="1990" width="240" x="1470" y="20" as="geometry" />
         </mxCell>
@@ -1008,9 +1014,6 @@
         <mxCell id="IFUoCI4UBVyAHxuj8HLz-142" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-2" source="IFUoCI4UBVyAHxuj8HLz-138" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="IFUoCI4UBVyAHxuj8HLz-141" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="IFUoCI4UBVyAHxuj8HLz-143" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-2" source="IFUoCI4UBVyAHxuj8HLz-141" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="IFUoCI4UBVyAHxuj8HLz-120">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="IFUoCI4UBVyAHxuj8HLz-149" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-2" source="IFUoCI4UBVyAHxuj8HLz-109" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="IFUoCI4UBVyAHxuj8HLz-113">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -1030,11 +1033,14 @@
         <mxCell id="IFUoCI4UBVyAHxuj8HLz-162" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-2" source="IFUoCI4UBVyAHxuj8HLz-151" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="IFUoCI4UBVyAHxuj8HLz-161">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="JO1HCIzdmvz0CjKBsryR-1" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-2" source="IFUoCI4UBVyAHxuj8HLz-141" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JO1HCIzdmvz0CjKBsryR-0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="nWPlF1juzdZEBVSsTIDH" name="View Bootstrap">
-    <mxGraphModel dx="874" dy="652" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1613" dy="940" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
