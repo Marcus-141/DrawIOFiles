@@ -708,7 +708,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="Copy of Page-5" id="9x1vNLXB27gRFrK1mxuv">
-    <mxGraphModel dx="2345" dy="1367" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="5954" dy="3469" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="T1Xj0U5oFEmTy5JKM3mb-0" />
         <mxCell id="T1Xj0U5oFEmTy5JKM3mb-1" parent="T1Xj0U5oFEmTy5JKM3mb-0" />
@@ -729,9 +729,6 @@
         </mxCell>
         <mxCell id="IFUoCI4UBVyAHxuj8HLz-113" parent="T1Xj0U5oFEmTy5JKM3mb-6" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" value="Displays job status and progress" vertex="1">
           <mxGeometry height="70" width="110" x="-152.5" y="1775" as="geometry" />
-        </mxCell>
-        <mxCell id="IFUoCI4UBVyAHxuj8HLz-137" parent="T1Xj0U5oFEmTy5JKM3mb-6" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" value="Show Resume/Restart action when applicable" vertex="1">
-          <mxGeometry height="70" width="110" x="-152.5" y="1485" as="geometry" />
         </mxCell>
         <mxCell id="IFUoCI4UBVyAHxuj8HLz-41" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-6" source="T1Xj0U5oFEmTy5JKM3mb-9" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="IFUoCI4UBVyAHxuj8HLz-40" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -939,8 +936,11 @@
         <mxCell id="IFUoCI4UBVyAHxuj8HLz-126" parent="T1Xj0U5oFEmTy5JKM3mb-6" style="whiteSpace=wrap;html=1;" value="Update job status = Interrupted" vertex="1">
           <mxGeometry height="60" width="120" x="577.5" y="1245" as="geometry" />
         </mxCell>
+        <mxCell id="ftpZwCUYl2Z695PvKiH9-3" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-6" source="IFUoCI4UBVyAHxuj8HLz-132" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ftpZwCUYl2Z695PvKiH9-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="IFUoCI4UBVyAHxuj8HLz-132" parent="T1Xj0U5oFEmTy5JKM3mb-6" style="whiteSpace=wrap;html=1;" value="Update job status and progress for Admin Portal" vertex="1">
-          <mxGeometry height="60" width="120" x="577.5" y="1485" as="geometry" />
+          <mxGeometry height="60" width="120" x="577.5" y="1365" as="geometry" />
         </mxCell>
         <mxCell id="IFUoCI4UBVyAHxuj8HLz-138" parent="T1Xj0U5oFEmTy5JKM3mb-6" style="whiteSpace=wrap;html=1;" value="Generate JSON message and publish to RMQ" vertex="1">
           <mxGeometry height="60" width="120" x="737.5" y="1005" as="geometry" />
@@ -1008,7 +1008,10 @@
         <mxCell id="IFUoCI4UBVyAHxuj8HLz-150" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-6" source="IFUoCI4UBVyAHxuj8HLz-147" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="IFUoCI4UBVyAHxuj8HLz-113">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="IFUoCI4UBVyAHxuj8HLz-164" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-6" source="IFUoCI4UBVyAHxuj8HLz-132" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="IFUoCI4UBVyAHxuj8HLz-137">
+        <mxCell id="ftpZwCUYl2Z695PvKiH9-2" parent="T1Xj0U5oFEmTy5JKM3mb-6" style="whiteSpace=wrap;html=1;" value="Show Resume/Restart action when applicable" vertex="1">
+          <mxGeometry height="60" width="120" x="577.5" y="1485" as="geometry" />
+        </mxCell>
+        <mxCell id="ftpZwCUYl2Z695PvKiH9-4" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-6" source="ftpZwCUYl2Z695PvKiH9-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IFUoCI4UBVyAHxuj8HLz-113">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="T1Xj0U5oFEmTy5JKM3mb-46" parent="T1Xj0U5oFEmTy5JKM3mb-2" style="swimlane;startSize=20;html=1;" value="RabbitMQ" vertex="1">
