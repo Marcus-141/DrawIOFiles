@@ -1050,7 +1050,7 @@
           <mxGeometry height="830" width="350" y="20" as="geometry" />
         </mxCell>
         <mxCell id="LjX9BhCPdBVHaQ9DTejn-130" parent="LjX9BhCPdBVHaQ9DTejn-2" style="rounded=0;whiteSpace=wrap;html=1;" value="Navigates to ANPR Parameter Messaging page" vertex="1">
-          <mxGeometry height="60" width="120" x="220" y="75" as="geometry" />
+          <mxGeometry height="60" width="120" x="205" y="75" as="geometry" />
         </mxCell>
         <mxCell id="LjX9BhCPdBVHaQ9DTejn-95" parent="LjX9BhCPdBVHaQ9DTejn-2" style="rounded=0;whiteSpace=wrap;html=1;" value="Selects bootstrap queue" vertex="1">
           <mxGeometry height="60" width="120" x="50" y="190" as="geometry" />
@@ -1059,7 +1059,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="LjX9BhCPdBVHaQ9DTejn-103" parent="LjX9BhCPdBVHaQ9DTejn-2" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="More than one selected?" vertex="1">
-          <mxGeometry height="80" width="80" x="240" y="180" as="geometry" />
+          <mxGeometry height="80" width="80" x="225" y="180" as="geometry" />
         </mxCell>
         <mxCell id="LjX9BhCPdBVHaQ9DTejn-106" edge="1" parent="LjX9BhCPdBVHaQ9DTejn-2" source="LjX9BhCPdBVHaQ9DTejn-95" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LjX9BhCPdBVHaQ9DTejn-103">
           <mxGeometry relative="1" x="-0.5942" as="geometry" />
