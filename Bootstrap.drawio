@@ -990,7 +990,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="Start Bootstrap" id="IHVIkqh6WlqJaZe82EQN">
-    <mxGraphModel dx="1613" dy="940" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="5SXFaTN82GzBryK8Uugf-0" />
         <mxCell id="5SXFaTN82GzBryK8Uugf-1" parent="5SXFaTN82GzBryK8Uugf-0" />
@@ -1050,14 +1050,14 @@
         <mxCell id="TOrjoAda8AcXKlZe0FeN-41" parent="5SXFaTN82GzBryK8Uugf-4" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;rounded=0;" value="Action?" vertex="1">
           <mxGeometry height="80" width="80" x="240" y="190" as="geometry" />
         </mxCell>
-        <mxCell id="ML-S8_o9X9mTDNBjkTV1-1" edge="1" parent="5SXFaTN82GzBryK8Uugf-4" source="TOrjoAda8AcXKlZe0FeN-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ML-S8_o9X9mTDNBjkTV1-0" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="TOrjoAda8AcXKlZe0FeN-44" parent="5SXFaTN82GzBryK8Uugf-4" style="whiteSpace=wrap;html=1;rounded=0;" value="Redirects to ANPR Parameter Messaging page" vertex="1">
           <mxGeometry height="60" width="120" x="220" y="330" as="geometry" />
         </mxCell>
         <mxCell id="TOrjoAda8AcXKlZe0FeN-57" parent="5SXFaTN82GzBryK8Uugf-4" style="whiteSpace=wrap;html=1;rounded=0;" value="Displays bootstrap progress" vertex="1">
           <mxGeometry height="60" width="120" x="220" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="ML-S8_o9X9mTDNBjkTV1-1" edge="1" parent="5SXFaTN82GzBryK8Uugf-4" source="TOrjoAda8AcXKlZe0FeN-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ML-S8_o9X9mTDNBjkTV1-0" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="ML-S8_o9X9mTDNBjkTV1-0" parent="5SXFaTN82GzBryK8Uugf-4" style="whiteSpace=wrap;html=1;rounded=0;" value="Displays ANPR Parameter Messaging page" vertex="1">
           <mxGeometry height="60" width="120" x="50" y="330" as="geometry" />
@@ -1128,7 +1128,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="Restart Bootstrap" id="B8d-EafYFLfv2AUkx8Hw">
-    <mxGraphModel dx="874" dy="652" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="645" dy="376" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="uPoIUya3DdituTzybBuK-0" />
         <mxCell id="uPoIUya3DdituTzybBuK-1" parent="uPoIUya3DdituTzybBuK-0" />
@@ -1499,26 +1499,26 @@
         <mxCell id="VjtX8ajcH0XsQ2iU73rY-27" parent="VjtX8ajcH0XsQ2iU73rY-25" style="whiteSpace=wrap;html=1;rounded=0;" value="Stops Bootstrap" vertex="1">
           <mxGeometry height="60" width="120" x="30" y="200" as="geometry" />
         </mxCell>
-        <mxCell id="z-RcENcNFYSi4vMdSGTI-5" edge="1" parent="VjtX8ajcH0XsQ2iU73rY-25" source="VjtX8ajcH0XsQ2iU73rY-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="VjtX8ajcH0XsQ2iU73rY-31">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="VjtX8ajcH0XsQ2iU73rY-29" parent="VjtX8ajcH0XsQ2iU73rY-25" style="whiteSpace=wrap;html=1;rounded=0;" value="Updates next_id in DB checkpoint to reflect latest updates" vertex="1">
           <mxGeometry height="60" width="120" x="240" y="200" as="geometry" />
         </mxCell>
-        <mxCell id="z-RcENcNFYSi4vMdSGTI-3" edge="1" parent="VjtX8ajcH0XsQ2iU73rY-25" source="VjtX8ajcH0XsQ2iU73rY-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="z-RcENcNFYSi4vMdSGTI-2" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="VjtX8ajcH0XsQ2iU73rY-31" parent="VjtX8ajcH0XsQ2iU73rY-25" style="whiteSpace=wrap;html=1;rounded=0;" value="Updates status = Stopping" vertex="1">
           <mxGeometry height="60" width="120" x="30" y="330" as="geometry" />
-        </mxCell>
-        <mxCell id="z-RcENcNFYSi4vMdSGTI-1" edge="1" parent="VjtX8ajcH0XsQ2iU73rY-25" source="VjtX8ajcH0XsQ2iU73rY-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="VjtX8ajcH0XsQ2iU73rY-34">
-          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VjtX8ajcH0XsQ2iU73rY-33" parent="VjtX8ajcH0XsQ2iU73rY-25" style="whiteSpace=wrap;html=1;rounded=0;" value="Retrieves the status and progress" vertex="1">
           <mxGeometry height="60" width="120" x="240" y="460" as="geometry" />
         </mxCell>
         <mxCell id="VjtX8ajcH0XsQ2iU73rY-34" parent="VjtX8ajcH0XsQ2iU73rY-25" style="whiteSpace=wrap;html=1;rounded=0;" value="Sends bootstrap details to admin portal" vertex="1">
           <mxGeometry height="60" width="120" x="30" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="z-RcENcNFYSi4vMdSGTI-5" edge="1" parent="VjtX8ajcH0XsQ2iU73rY-25" source="VjtX8ajcH0XsQ2iU73rY-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="VjtX8ajcH0XsQ2iU73rY-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z-RcENcNFYSi4vMdSGTI-3" edge="1" parent="VjtX8ajcH0XsQ2iU73rY-25" source="VjtX8ajcH0XsQ2iU73rY-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="z-RcENcNFYSi4vMdSGTI-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z-RcENcNFYSi4vMdSGTI-1" edge="1" parent="VjtX8ajcH0XsQ2iU73rY-25" source="VjtX8ajcH0XsQ2iU73rY-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="VjtX8ajcH0XsQ2iU73rY-34">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="z-RcENcNFYSi4vMdSGTI-4" edge="1" parent="VjtX8ajcH0XsQ2iU73rY-25" source="z-RcENcNFYSi4vMdSGTI-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="VjtX8ajcH0XsQ2iU73rY-33">
           <mxGeometry relative="1" as="geometry" />
