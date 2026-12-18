@@ -360,7 +360,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="Overall Technical Design Process Flow" id="9x1vNLXB27gRFrK1mxuv">
-    <mxGraphModel dx="4074" dy="2374" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="5954" dy="3469" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="T1Xj0U5oFEmTy5JKM3mb-0" />
         <mxCell id="T1Xj0U5oFEmTy5JKM3mb-1" parent="T1Xj0U5oFEmTy5JKM3mb-0" />
@@ -758,8 +758,14 @@
         <mxCell id="aRfGHu2E89UlnL3D0-ms-45" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-6" source="aRfGHu2E89UlnL3D0-ms-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aRfGHu2E89UlnL3D0-ms-44" value="IN_PROGRESS">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="aRfGHu2E89UlnL3D0-ms-47" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-6" source="aRfGHu2E89UlnL3D0-ms-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aRfGHu2E89UlnL3D0-ms-46" value="STOPPING">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="aRfGHu2E89UlnL3D0-ms-47" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-6" source="aRfGHu2E89UlnL3D0-ms-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="aRfGHu2E89UlnL3D0-ms-60" value="STOPPING">
+          <mxGeometry relative="1" x="-0.7029" as="geometry">
+            <Array as="points">
+              <mxPoint x="1877.5" y="825" />
+              <mxPoint x="1877.5" y="1366" />
+            </Array>
+            <mxPoint x="1927.5" y="1370" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="aRfGHu2E89UlnL3D0-ms-54" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-6" source="aRfGHu2E89UlnL3D0-ms-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aRfGHu2E89UlnL3D0-ms-53" value="Others">
           <mxGeometry relative="1" as="geometry" />
@@ -775,12 +781,6 @@
         </mxCell>
         <mxCell id="aRfGHu2E89UlnL3D0-ms-44" parent="T1Xj0U5oFEmTy5JKM3mb-6" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Successfully stopped?&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="80" width="112.49" x="1651.25" y="947.5" as="geometry" />
-        </mxCell>
-        <mxCell id="aRfGHu2E89UlnL3D0-ms-64" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-6" source="aRfGHu2E89UlnL3D0-ms-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aRfGHu2E89UlnL3D0-ms-60">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="aRfGHu2E89UlnL3D0-ms-46" parent="T1Xj0U5oFEmTy5JKM3mb-6" style="whiteSpace=wrap;html=1;" value="&lt;div&gt;Update Bootstrap status:&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;status = STOPPING&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;next_id = id of next vehicle record&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;confirmed_count += 1&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;updated_by = ID of user who executed the command&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;updated_at = current time up to milliseconds&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="145" width="176.25" x="1857.49" y="752.5" as="geometry" />
         </mxCell>
         <mxCell id="aRfGHu2E89UlnL3D0-ms-48" parent="T1Xj0U5oFEmTy5JKM3mb-6" style="whiteSpace=wrap;html=1;" value="&lt;p style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-family: Calibri; font-size: 10.6667px; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-size: 8pt;&quot;&gt;Returns error:&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-family: Calibri; font-size: 10.6667px; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-size: 8pt;&quot;&gt;400: Invalid request&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-family: Calibri; font-size: 10.6667px; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-size: 8pt;&quot;&gt;401: Unautheticated&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-family: Calibri; font-size: 10.6667px; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-size: 8pt;&quot;&gt;403: Access Denied&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-family: Calibri; font-size: 10.6667px; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-size: 8pt;&quot;&gt;404: SK/SI not found&lt;/span&gt;&lt;/p&gt;" vertex="1">
           <mxGeometry height="70" width="130" x="1467.5" y="470" as="geometry" />
@@ -812,8 +812,8 @@
         <mxCell id="aRfGHu2E89UlnL3D0-ms-62" parent="T1Xj0U5oFEmTy5JKM3mb-6" style="whiteSpace=wrap;html=1;" value="&lt;div&gt;Update Bootstrap Status:&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Status = INTERRUPTED&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="152.51" x="1631.24" y="1495" as="geometry" />
         </mxCell>
-        <mxCell id="aRfGHu2E89UlnL3D0-ms-65" parent="T1Xj0U5oFEmTy5JKM3mb-6" style="whiteSpace=wrap;html=1;" value="&lt;div&gt;Sends updated status = INTERRUPTED to admin portal&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;and displays status in status column&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="186.25" x="1614.37" y="1650" as="geometry" />
+        <mxCell id="aRfGHu2E89UlnL3D0-ms-65" parent="T1Xj0U5oFEmTy5JKM3mb-6" style="whiteSpace=wrap;html=1;" value="&lt;div&gt;Sends updated status = INTERRUPTED to admin portal&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;and displays saved progress and enables Resume/Restart button&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="186.25" x="1614.37" y="1654" as="geometry" />
         </mxCell>
         <mxCell id="aRfGHu2E89UlnL3D0-ms-67" edge="1" parent="T1Xj0U5oFEmTy5JKM3mb-2" source="aRfGHu2E89UlnL3D0-ms-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IFUoCI4UBVyAHxuj8HLz-113">
           <mxGeometry relative="1" as="geometry" />
