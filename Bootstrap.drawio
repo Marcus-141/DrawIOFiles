@@ -1964,9 +1964,6 @@
         <mxCell id="SCd673bbYVeoSmCvkZFR-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Captures new records/updates from 4.00 pm onwards. Includes INSERT,UPDATE" vertex="1">
           <mxGeometry height="74" width="135" x="502.5" y="126" as="geometry" />
         </mxCell>
-        <mxCell id="Suzchf5OAJDlokOPhrV6-18" edge="1" parent="1" source="SCd673bbYVeoSmCvkZFR-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Suzchf5OAJDlokOPhrV6-17" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-19" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Capture baseline snapshot ofeligible recordsfrom ops_vehicle" vertex="1">
           <mxGeometry height="50" width="160" x="235" y="126" as="geometry" />
         </mxCell>
@@ -2057,6 +2054,9 @@
         </mxCell>
         <mxCell id="Suzchf5OAJDlokOPhrV6-13" edge="1" parent="1" source="Suzchf5OAJDlokOPhrV6-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.394;entryY=0.828;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Suzchf5OAJDlokOPhrV6-12">
           <mxGeometry relative="1" x="-0.0683" as="geometry" />
+        </mxCell>
+        <mxCell id="Suzchf5OAJDlokOPhrV6-18" edge="1" parent="1" source="SCd673bbYVeoSmCvkZFR-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Suzchf5OAJDlokOPhrV6-17" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Suzchf5OAJDlokOPhrV6-16" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;E.g., The total of eligible bootstrap record is 50, only 50 will be sent to the bootstrap exchange after the 4.00pm cut off. Any records from 4.00pm onwards will be sent to the fanout exchange. The SI shall only retain the latest information based on the record&#39;s version" vertex="1">
           <mxGeometry height="124" width="272" x="720" y="406" as="geometry" />
