@@ -901,7 +901,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="Copy of Overall Technical Design Process Flow" id="uyJup0Jsi3QBEHLRDCXh">
-    <mxGraphModel dx="850" dy="451" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2202" dy="1114" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="ZnWa3uZ5hdbtD0U31blF-0" />
         <mxCell id="ZnWa3uZ5hdbtD0U31blF-1" parent="ZnWa3uZ5hdbtD0U31blF-0" />
@@ -972,9 +972,6 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="ZnWa3uZ5hdbtD0U31blF-139" edge="1" parent="ZnWa3uZ5hdbtD0U31blF-2" source="ZnWa3uZ5hdbtD0U31blF-124" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZnWa3uZ5hdbtD0U31blF-5">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="ZnWa3uZ5hdbtD0U31blF-142" edge="1" parent="ZnWa3uZ5hdbtD0U31blF-2" source="ZnWa3uZ5hdbtD0U31blF-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZnWa3uZ5hdbtD0U31blF-5">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="71.29999999999995" y="1460" as="targetPoint" />
@@ -1033,6 +1030,9 @@
         </mxCell>
         <mxCell id="ZnWa3uZ5hdbtD0U31blF-27" parent="ZnWa3uZ5hdbtD0U31blF-12" style="whiteSpace=wrap;html=1;" value="Capture baseline scope, generate job ID, retrieves total number of eligible records and starts initial batch with the original baseline records" vertex="1">
           <mxGeometry height="90" width="176.25" x="772.0200000000001" y="1320.5" as="geometry" />
+        </mxCell>
+        <mxCell id="YlRd6w-THXxM5NcSS7fO-2" edge="1" parent="ZnWa3uZ5hdbtD0U31blF-12" source="ZnWa3uZ5hdbtD0U31blF-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="YlRd6w-THXxM5NcSS7fO-1" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="ZnWa3uZ5hdbtD0U31blF-29" parent="ZnWa3uZ5hdbtD0U31blF-12" style="whiteSpace=wrap;html=1;" value="Update bootstrap status record:&lt;br&gt;status = IN_PROGRESS&lt;div&gt;updated_by = -97 (ID of user that executed the command)&lt;/div&gt;&lt;div&gt;updated_at = current time up to milliseconds&lt;/div&gt;" vertex="1">
           <mxGeometry height="110" width="160" x="297.5" y="848" as="geometry" />
@@ -1247,7 +1247,7 @@
           <mxGeometry height="80" width="112.49" x="1651.25" y="947.5" as="geometry" />
         </mxCell>
         <mxCell id="ZnWa3uZ5hdbtD0U31blF-124" parent="ZnWa3uZ5hdbtD0U31blF-12" style="whiteSpace=wrap;html=1;" value="&lt;p style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-family: Calibri; font-size: 10.6667px; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-size: 8pt;&quot;&gt;Returns error:&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-family: Calibri; font-size: 10.6667px; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-size: 8pt;&quot;&gt;400: Invalid request&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-family: Calibri; font-size: 10.6667px; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-size: 8pt;&quot;&gt;401: Unautheticated&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-family: Calibri; font-size: 10.6667px; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-size: 8pt;&quot;&gt;403: Access Denied&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-family: Calibri; font-size: 10.6667px; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-size: 8pt;&quot;&gt;404: SK/SI not found&lt;/span&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="70" width="130" x="1467.5" y="470" as="geometry" />
+          <mxGeometry height="70" width="130" x="1837.5" y="470" as="geometry" />
         </mxCell>
         <mxCell id="ZnWa3uZ5hdbtD0U31blF-125" parent="ZnWa3uZ5hdbtD0U31blF-12" style="whiteSpace=wrap;html=1;" value="&lt;p style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-family: Calibri; font-size: 10.6667px; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-size: 8pt;&quot;&gt;Returns error:&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-family: Calibri; font-size: 10.6667px; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-size: 8pt;&quot;&gt;404: Not Found&lt;/span&gt;&lt;/p&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="1472.4950000000001" y="635" as="geometry" />
@@ -1278,6 +1278,9 @@
         </mxCell>
         <mxCell id="ZnWa3uZ5hdbtD0U31blF-134" parent="ZnWa3uZ5hdbtD0U31blF-12" style="whiteSpace=wrap;html=1;" value="&lt;div&gt;Sends updated status = INTERRUPTED to admin portal&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;and displays saved progress and enables Resume/Restart button&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="186.25" x="1614.37" y="1654" as="geometry" />
+        </mxCell>
+        <mxCell id="YlRd6w-THXxM5NcSS7fO-1" parent="ZnWa3uZ5hdbtD0U31blF-12" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="481.09000000000003" y="1335.5" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
