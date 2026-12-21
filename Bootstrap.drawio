@@ -1943,42 +1943,38 @@
     </mxGraphModel>
   </diagram>
   <diagram id="OyoxUyivvuu6_iqCMbXj" name="Page-10">
-    <mxGraphModel dx="1140" dy="1723" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1318" dy="1820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="SCd673bbYVeoSmCvkZFR-12" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;SI 1&lt;div&gt;Datbase&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="60" x="215" y="780" as="geometry" />
+          <mxGeometry height="60" width="60" x="215" y="658" as="geometry" />
         </mxCell>
-        <mxCell id="SCd673bbYVeoSmCvkZFR-20" edge="1" parent="1" source="SCd673bbYVeoSmCvkZFR-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SCd673bbYVeoSmCvkZFR-19" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="SCd673bbYVeoSmCvkZFR-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Bootstrap snapshot cuts off at 4.00 pm&lt;br&gt;(captures a specific number of records for parameter bootstrap)" vertex="1">
-          <mxGeometry height="80" width="135" x="247.5" y="246" as="geometry" />
+        <mxCell id="SCd673bbYVeoSmCvkZFR-20" edge="1" parent="1" source="Suzchf5OAJDlokOPhrV6-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.627;exitY=0.828;exitDx=0;exitDy=0;exitPerimeter=0;" target="SCd673bbYVeoSmCvkZFR-19" value="">
+          <mxGeometry relative="1" x="0.7459" as="geometry">
+            <mxPoint x="315" y="206" as="sourcePoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-15" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;SI 2&lt;div&gt;Datbase&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="60" x="345" y="780" as="geometry" />
-        </mxCell>
-        <mxCell id="SCd673bbYVeoSmCvkZFR-16" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;ops_vehicle" vertex="1">
-          <mxGeometry height="60" width="70" x="534.5" y="83" as="geometry" />
+          <mxGeometry height="60" width="60" x="345" y="658" as="geometry" />
         </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-49" edge="1" parent="1" source="SCd673bbYVeoSmCvkZFR-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SCd673bbYVeoSmCvkZFR-23">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="SCd673bbYVeoSmCvkZFR-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="New records/ updates after snapshot cut off, 4.00 pm onwards" vertex="1">
-          <mxGeometry height="60" width="120" x="510" y="246" as="geometry" />
+        <mxCell id="SCd673bbYVeoSmCvkZFR-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Captures new records/updates from 4.00 pm onwards. Includes INSERT,UPDATE" vertex="1">
+          <mxGeometry height="74" width="135" x="502.5" y="126" as="geometry" />
         </mxCell>
-        <mxCell id="SCd673bbYVeoSmCvkZFR-22" edge="1" parent="1" source="SCd673bbYVeoSmCvkZFR-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SCd673bbYVeoSmCvkZFR-21" value="">
+        <mxCell id="Suzchf5OAJDlokOPhrV6-18" edge="1" parent="1" source="SCd673bbYVeoSmCvkZFR-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Suzchf5OAJDlokOPhrV6-17" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="SCd673bbYVeoSmCvkZFR-19" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Initial bootstrap captures baseline scope, generate job ID, retrieves total number of eligible records and starts initial batch with the original baseline records" vertex="1">
-          <mxGeometry height="80" width="180" x="225" y="368" as="geometry" />
+        <mxCell id="SCd673bbYVeoSmCvkZFR-19" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Capture baseline snapshot ofeligible recordsfrom ops_vehicle" vertex="1">
+          <mxGeometry height="50" width="160" x="235" y="126" as="geometry" />
         </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-21" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Bootstrap exchange&lt;br&gt;&lt;div&gt;(EX.PARAMETER.BOOTSTRAP&lt;/div&gt;&lt;div&gt;Topic)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="195" x="217.5" y="490" as="geometry" />
+          <mxGeometry height="60" width="195" x="217.5" y="368" as="geometry" />
         </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-23" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Fanout exhcnage&lt;div&gt;(&lt;span style=&quot;background-color: transparent;&quot;&gt;EX.PARAMETER.FANOUT&lt;/span&gt;&lt;/div&gt;&lt;div&gt;Fanout)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="160" x="490" y="490" as="geometry" />
+          <mxGeometry height="60" width="160" x="490" y="368" as="geometry" />
         </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-32" edge="1" parent="1" source="SCd673bbYVeoSmCvkZFR-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1.051;exitY=0.868;exitDx=0;exitDy=0;exitPerimeter=0;" target="SCd673bbYVeoSmCvkZFR-30">
           <mxGeometry relative="1" as="geometry" />
@@ -1987,7 +1983,7 @@
           <mxGeometry relative="1" x="0.1041" as="geometry" />
         </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-26" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=strokeColor;rotation=90;" value="" vertex="1">
-          <mxGeometry height="180" width="5" x="309.5" y="502.5" as="geometry" />
+          <mxGeometry height="180" width="5" x="309.5" y="380.5" as="geometry" />
         </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-28" edge="1" parent="1" source="SCd673bbYVeoSmCvkZFR-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.635;entryY=0.481;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SCd673bbYVeoSmCvkZFR-26">
           <mxGeometry relative="1" as="geometry" />
@@ -1996,10 +1992,10 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="SI 1 Bootstrap queue" vertex="1">
-          <mxGeometry height="50" width="90" x="200" y="640" as="geometry" />
+          <mxGeometry height="50" width="90" x="200" y="518" as="geometry" />
         </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="SI 2 Bootstrap queue" vertex="1">
-          <mxGeometry height="50" width="90" x="330" y="640" as="geometry" />
+          <mxGeometry height="50" width="90" x="330" y="518" as="geometry" />
         </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-35" edge="1" parent="1" source="SCd673bbYVeoSmCvkZFR-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SCd673bbYVeoSmCvkZFR-15">
           <mxGeometry relative="1" as="geometry" />
@@ -2011,27 +2007,27 @@
           <mxGeometry relative="1" x="0.2294" as="geometry" />
         </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-36" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=strokeColor;rotation=90;" value="" vertex="1">
-          <mxGeometry height="180" width="5" x="567.5" y="502.5" as="geometry" />
+          <mxGeometry height="180" width="5" x="567.5" y="380.5" as="geometry" />
         </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="SI 1 Fanout queue" vertex="1">
-          <mxGeometry height="50" width="90" x="460" y="640" as="geometry" />
+          <mxGeometry height="50" width="90" x="460" y="518" as="geometry" />
         </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="SI 2 Fanout queue" vertex="1">
-          <mxGeometry height="50" width="90" x="590" y="640" as="geometry" />
+          <mxGeometry height="50" width="90" x="590" y="518" as="geometry" />
         </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-39" edge="1" parent="1" source="SCd673bbYVeoSmCvkZFR-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SCd673bbYVeoSmCvkZFR-12">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="505" y="720" />
-              <mxPoint x="245" y="720" />
+              <mxPoint x="505" y="598" />
+              <mxPoint x="245" y="598" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-40" edge="1" parent="1" source="SCd673bbYVeoSmCvkZFR-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SCd673bbYVeoSmCvkZFR-15">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="635" y="750" />
-              <mxPoint x="375" y="750" />
+              <mxPoint x="635" y="628" />
+              <mxPoint x="375" y="628" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -2047,26 +2043,29 @@
         <mxCell id="Suzchf5OAJDlokOPhrV6-10" edge="1" parent="1" source="Suzchf5OAJDlokOPhrV6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Suzchf5OAJDlokOPhrV6-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Suzchf5OAJDlokOPhrV6-3" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" value="Start bootstrap" vertex="1">
-          <mxGeometry height="30" width="80" x="275" y="-10" as="geometry" />
+        <mxCell id="Suzchf5OAJDlokOPhrV6-3" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" value="Start&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="80" x="275" y="-130" as="geometry" />
         </mxCell>
-        <mxCell id="Suzchf5OAJDlokOPhrV6-8" edge="1" parent="1" source="Suzchf5OAJDlokOPhrV6-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SCd673bbYVeoSmCvkZFR-16" value="Reads&lt;br&gt;eligible&lt;br&gt;records">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="Suzchf5OAJDlokOPhrV6-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Retrieves eligible vehicle records from ops_vehicle" vertex="1">
-          <mxGeometry height="80" width="135" x="247.5" y="73" as="geometry" />
-        </mxCell>
-        <mxCell id="Suzchf5OAJDlokOPhrV6-14" edge="1" parent="1" source="Suzchf5OAJDlokOPhrV6-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.718;exitY=0.829;exitDx=0;exitDy=0;exitPerimeter=0;" target="SCd673bbYVeoSmCvkZFR-14">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="Suzchf5OAJDlokOPhrV6-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Establish ANPR Parameter messaging cutoff at 5.00 p.m." vertex="1">
+          <mxGeometry height="80" width="135" x="247.5" y="-47" as="geometry" />
         </mxCell>
         <mxCell id="Suzchf5OAJDlokOPhrV6-15" edge="1" parent="1" source="Suzchf5OAJDlokOPhrV6-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.582;exitY=0.158;exitDx=0;exitDy=0;exitPerimeter=0;" target="SCd673bbYVeoSmCvkZFR-17">
           <mxGeometry relative="1" x="0.1645" as="geometry" />
         </mxCell>
         <mxCell id="Suzchf5OAJDlokOPhrV6-12" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=strokeColor;rotation=90;" value="" vertex="1">
-          <mxGeometry height="380" width="5" x="437.5" y="12.5" as="geometry" />
+          <mxGeometry height="380" width="5" x="437.5" y="-107.5" as="geometry" />
         </mxCell>
         <mxCell id="Suzchf5OAJDlokOPhrV6-13" edge="1" parent="1" source="Suzchf5OAJDlokOPhrV6-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.394;entryY=0.828;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Suzchf5OAJDlokOPhrV6-12">
           <mxGeometry relative="1" x="-0.0683" as="geometry" />
+        </mxCell>
+        <mxCell id="Suzchf5OAJDlokOPhrV6-16" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;E.g., The total of eligible bootstrap record is 50, only 50 will be sent to the bootstrap exchange after the 4.00pm cut off. Any records from 4.00pm onwards will be sent to the fanout exchange. The SI shall only retain the latest information based on the record&#39;s version" vertex="1">
+          <mxGeometry height="124" width="272" x="720" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="GfXVSkCBRGlnlv5-7Owl-1" edge="1" parent="1" source="Suzchf5OAJDlokOPhrV6-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SCd673bbYVeoSmCvkZFR-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Suzchf5OAJDlokOPhrV6-17" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Create Bootstrap Job ID, capture total_count, min_id, max_id,&amp;nbsp; si_lable, sk_label and start batch publishing" vertex="1">
+          <mxGeometry height="80" width="160" x="235" y="232" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
