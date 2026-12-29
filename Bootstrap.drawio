@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="10">
+<mxfile host="app.diagrams.net" pages="11">
   <diagram id="AlWSLbGz4mqtynzGHww8" name="Fanout">
     <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
@@ -2066,6 +2066,164 @@
         </mxCell>
         <mxCell id="Suzchf5OAJDlokOPhrV6-17" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Create Bootstrap Job ID, capture total_count, min_id, max_id,&amp;nbsp; si_lable, sk_label and start batch publishing" vertex="1">
           <mxGeometry height="80" width="160" x="235" y="232" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="rrrregQe0JAJ9eA0rVn-" name="Page-11">
+    <mxGraphModel dx="2089" dy="1068" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="os0oPG2w24-GQPIRPEB2-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;" value="JustGO Parameter Bootstrapping" vertex="1">
+          <mxGeometry height="30" width="1440" x="157" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-2" parent="1" style="swimlane;horizontal=1;startSize=30;fillColor=#F7F8FA;strokeColor=#9AA4B2;fontSize=14;fontStyle=1;html=1;" value="JustGO Admin Portal" vertex="1">
+          <mxGeometry height="590" width="180" x="157" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-3" parent="os0oPG2w24-GQPIRPEB2-2" style="ellipse;whiteSpace=wrap;html=1;fontSize=14;" value="Select Bootstrap Queue&#xa;Start / Resume / Restart&#xa;View / Restart" vertex="1">
+          <mxGeometry height="70" width="150" x="15" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-4" parent="os0oPG2w24-GQPIRPEB2-2" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="ANPR Parameter&#xa;Messaging Page" vertex="1">
+          <mxGeometry height="65" width="150" x="15" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-5" parent="1" style="swimlane;horizontal=1;startSize=30;fillColor=#F6F9FF;strokeColor=#9AA4B2;fontSize=14;fontStyle=1;html=1;" value="JustGO Backend" vertex="1">
+          <mxGeometry height="590" width="640" x="337" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-6" parent="os0oPG2w24-GQPIRPEB2-5" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Bootstrap Backend API&#xa;(Internal API Key)" vertex="1">
+          <mxGeometry height="65" width="150" x="100" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-7" parent="os0oPG2w24-GQPIRPEB2-5" style="shape=cylinder3;whiteSpace=wrap;html=1;fontSize=14;" value="ops_bootstrap_status" vertex="1">
+          <mxGeometry height="85" width="150" x="445" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-8" parent="os0oPG2w24-GQPIRPEB2-5" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Bootstrap Worker&#xa;(Scheduled Background Job)" vertex="1">
+          <mxGeometry height="70" width="165" x="100" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-9" parent="os0oPG2w24-GQPIRPEB2-5" style="shape=cylinder3;whiteSpace=wrap;html=1;fontSize=14;" value="ops_vehicle" vertex="1">
+          <mxGeometry height="85" width="150" x="445" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-10" parent="os0oPG2w24-GQPIRPEB2-5" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="SI Response Consumer" vertex="1">
+          <mxGeometry height="65" width="165" x="100" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-11" parent="os0oPG2w24-GQPIRPEB2-5" style="shape=cylinder3;whiteSpace=wrap;html=1;fontSize=14;" value="ops_vehicle_si_version" vertex="1">
+          <mxGeometry height="85" width="150" x="445" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-12" edge="1" parent="os0oPG2w24-GQPIRPEB2-5" source="os0oPG2w24-GQPIRPEB2-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;" target="os0oPG2w24-GQPIRPEB2-7" value="Create / Update Job">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-13" edge="1" parent="os0oPG2w24-GQPIRPEB2-5" source="os0oPG2w24-GQPIRPEB2-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;" target="os0oPG2w24-GQPIRPEB2-6" value="Read Status">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-14" edge="1" parent="os0oPG2w24-GQPIRPEB2-5" source="os0oPG2w24-GQPIRPEB2-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="os0oPG2w24-GQPIRPEB2-7" value="Claim Job / Save Checkpoint">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="183" y="266" />
+              <mxPoint x="520" y="266" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-15" edge="1" parent="os0oPG2w24-GQPIRPEB2-5" source="os0oPG2w24-GQPIRPEB2-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;exitX=1;exitY=0.5;entryX=0;entryY=0.47058823529411764;" target="os0oPG2w24-GQPIRPEB2-9" value="Read Vehicles (by batch)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-16" edge="1" parent="os0oPG2w24-GQPIRPEB2-5" source="os0oPG2w24-GQPIRPEB2-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="os0oPG2w24-GQPIRPEB2-11" value="Update si_version">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-17" parent="1" style="swimlane;horizontal=1;startSize=30;fillColor=#FFF7F2;strokeColor=#9AA4B2;fontSize=14;fontStyle=1;html=1;" value="RabbitMQ" vertex="1">
+          <mxGeometry height="590" width="370" x="977" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-18" parent="os0oPG2w24-GQPIRPEB2-17" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="RabbitMQ&#xa;Management API" vertex="1">
+          <mxGeometry height="65" width="155" x="130" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-19" parent="os0oPG2w24-GQPIRPEB2-17" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="EX.PARAMETER" vertex="1">
+          <mxGeometry height="65" width="125" x="20" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-20" parent="os0oPG2w24-GQPIRPEB2-17" style="shape=cylinder3;whiteSpace=wrap;html=1;fontSize=14;" value="Q.VEHICLE.ANPR.&#xa;&lt;SK&gt;.&lt;SI&gt;.&#xa;BOOTSTRAP" vertex="1">
+          <mxGeometry height="80" width="125" x="225" y="307.5" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-21" parent="os0oPG2w24-GQPIRPEB2-17" style="shape=cylinder3;whiteSpace=wrap;html=1;fontSize=14;" value="Q.VEHICLE.ANPR.&#xa;&lt;SK&gt;.&lt;SI&gt;.RES" vertex="1">
+          <mxGeometry height="85" width="125" x="20" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-22" parent="os0oPG2w24-GQPIRPEB2-17" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="EX.PARAMETER.RES" vertex="1">
+          <mxGeometry height="65" width="145" x="205" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-23" edge="1" parent="os0oPG2w24-GQPIRPEB2-17" source="os0oPG2w24-GQPIRPEB2-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="os0oPG2w24-GQPIRPEB2-20" value="Route">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-24" edge="1" parent="os0oPG2w24-GQPIRPEB2-17" source="os0oPG2w24-GQPIRPEB2-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="os0oPG2w24-GQPIRPEB2-21" value="Route">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-25" parent="1" style="swimlane;horizontal=1;startSize=30;fillColor=#F3FAF5;strokeColor=#9AA4B2;fontSize=14;fontStyle=1;html=1;" value="SI Backend" vertex="1">
+          <mxGeometry height="590" width="220" x="1347" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-26" parent="os0oPG2w24-GQPIRPEB2-25" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="SI Consumer&#xa;Function" vertex="1">
+          <mxGeometry height="70" width="180" x="20" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-27" parent="os0oPG2w24-GQPIRPEB2-25" style="shape=cylinder3;whiteSpace=wrap;html=1;fontSize=14;" value="vehicle_table" vertex="1">
+          <mxGeometry height="85" width="145" x="45" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-28" edge="1" parent="os0oPG2w24-GQPIRPEB2-25" source="os0oPG2w24-GQPIRPEB2-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;exitX=0.5416666666666666;exitY=0;entryX=0.5;entryY=1;" target="os0oPG2w24-GQPIRPEB2-27" value="Store">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-29" edge="1" parent="1" source="os0oPG2w24-GQPIRPEB2-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;" target="os0oPG2w24-GQPIRPEB2-6" value="HTTPS Request">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-30" edge="1" parent="1" source="os0oPG2w24-GQPIRPEB2-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;" target="os0oPG2w24-GQPIRPEB2-4" value="JSON Response">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-31" edge="1" parent="1" source="os0oPG2w24-GQPIRPEB2-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="os0oPG2w24-GQPIRPEB2-19" value="Publish Messages">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="492" />
+              <mxPoint x="1060" y="492" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-32" edge="1" parent="1" source="os0oPG2w24-GQPIRPEB2-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;dashed=1;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="os0oPG2w24-GQPIRPEB2-8" value="Publisher Confirm (Broker)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="478" />
+              <mxPoint x="520" y="478" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-33" edge="1" parent="1" source="os0oPG2w24-GQPIRPEB2-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="os0oPG2w24-GQPIRPEB2-18" value="Get Queue Information">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="512" y="271" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-34" edge="1" parent="1" source="os0oPG2w24-GQPIRPEB2-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;exitX=1;exitY=0.5263157894736842;entryX=0;entryY=0.5;" target="os0oPG2w24-GQPIRPEB2-26" value="Consume">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1347" y="548" />
+              <mxPoint x="1347" y="548" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-35" edge="1" parent="1" source="os0oPG2w24-GQPIRPEB2-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="os0oPG2w24-GQPIRPEB2-22" value="Publish Response">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1457" y="716" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="os0oPG2w24-GQPIRPEB2-36" edge="1" parent="1" source="os0oPG2w24-GQPIRPEB2-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="os0oPG2w24-GQPIRPEB2-10" value="Consume">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="965" y="716" />
+              <mxPoint x="965" y="764" />
+              <mxPoint x="520" y="764" />
+            </Array>
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
