@@ -2229,12 +2229,12 @@
     </mxGraphModel>
   </diagram>
   <diagram id="DiJx2vLOAk9_Iwrkptpn" name="ANPR Create Queue">
-    <mxGraphModel dx="7313" dy="3738" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="4179" dy="2136" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="MAg5ZjDrf2CV9s3A7j7s-1" parent="1" style="swimlane;swimlaneCorners=1;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;startSize=20;html=1;" value="ANPR Create Queues" vertex="1">
-          <mxGeometry height="2849" width="1575" x="106" y="145" as="geometry" />
+          <mxGeometry height="2757" width="1438" x="106" y="145" as="geometry" />
         </mxCell>
         <mxCell id="MAg5ZjDrf2CV9s3A7j7s-2" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-1" source="MAg5ZjDrf2CV9s3A7j7s-29" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;dashed=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="MAg5ZjDrf2CV9s3A7j7s-19">
           <mxGeometry relative="1" x="-0.1573" as="geometry">
@@ -2272,7 +2272,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="MAg5ZjDrf2CV9s3A7j7s-6" parent="MAg5ZjDrf2CV9s3A7j7s-1" style="swimlane;swimlaneCorners=1;startSize=20;html=1;" value="Lane 1" vertex="1">
-          <mxGeometry height="2829" width="290" y="20" as="geometry" />
+          <mxGeometry height="2737" width="290" y="20" as="geometry" />
         </mxCell>
         <mxCell id="MAg5ZjDrf2CV9s3A7j7s-7" parent="MAg5ZjDrf2CV9s3A7j7s-6" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;" value="Admin selects SK and SI&#xa;and clicks Create." vertex="1">
           <mxGeometry height="65" width="210" x="44" y="55" as="geometry" />
@@ -2338,7 +2338,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="MAg5ZjDrf2CV9s3A7j7s-21" parent="MAg5ZjDrf2CV9s3A7j7s-1" style="swimlane;swimlaneCorners=1;startSize=20;html=1;" value="Lane 2" vertex="1">
-          <mxGeometry height="2829" width="1285" x="290" y="20" as="geometry" />
+          <mxGeometry height="2737" width="1148" x="290" y="20" as="geometry" />
         </mxCell>
         <mxCell id="MAg5ZjDrf2CV9s3A7j7s-22" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="Authenticate the API request&#xa;Validate required fields: sk and si&#xa;Check the SK/SI pair is in ops_sk_label" vertex="1">
           <mxGeometry height="85" width="400" x="97" y="51" as="geometry" />
