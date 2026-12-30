@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="11">
+<mxfile host="app.diagrams.net" pages="12">
   <diagram id="AlWSLbGz4mqtynzGHww8" name="Fanout">
     <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
@@ -2224,6 +2224,337 @@
               <mxPoint x="520" y="764" />
             </Array>
           </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="DiJx2vLOAk9_Iwrkptpn" name="ANPR Create Queue">
+    <mxGraphModel dx="7313" dy="3738" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-1" parent="1" style="swimlane;swimlaneCorners=1;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;startSize=20;html=1;" value="ANPR Create Queues" vertex="1">
+          <mxGeometry height="2849" width="1575" x="106" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-2" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-1" source="MAg5ZjDrf2CV9s3A7j7s-29" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;dashed=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="MAg5ZjDrf2CV9s3A7j7s-19">
+          <mxGeometry relative="1" x="-0.1573" as="geometry">
+            <Array as="points">
+              <mxPoint x="1019.5" y="1797" />
+              <mxPoint x="343.5" y="1797" />
+              <mxPoint x="343.5" y="2610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-3" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-1" source="MAg5ZjDrf2CV9s3A7j7s-34" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;dashed=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="MAg5ZjDrf2CV9s3A7j7s-19">
+          <mxGeometry relative="1" x="-0.1877" as="geometry">
+            <Array as="points">
+              <mxPoint x="1019.5" y="2263" />
+              <mxPoint x="367.8" y="2263" />
+              <mxPoint x="367.8" y="2610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-4" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-1" source="MAg5ZjDrf2CV9s3A7j7s-31" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;dashed=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="MAg5ZjDrf2CV9s3A7j7s-19">
+          <mxGeometry relative="1" x="-0.1331" as="geometry">
+            <Array as="points">
+              <mxPoint x="1285.5" y="2270" />
+              <mxPoint x="357.4" y="2270" />
+              <mxPoint x="357.4" y="2610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-5" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-1" source="MAg5ZjDrf2CV9s3A7j7s-50" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;dashed=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="376.5" y="2284" />
+              <mxPoint x="376.5" y="2610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-6" parent="MAg5ZjDrf2CV9s3A7j7s-1" style="swimlane;swimlaneCorners=1;startSize=20;html=1;" value="Lane 1" vertex="1">
+          <mxGeometry height="2829" width="290" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-7" parent="MAg5ZjDrf2CV9s3A7j7s-6" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;" value="Admin selects SK and SI&#xa;and clicks Create." vertex="1">
+          <mxGeometry height="65" width="210" x="44" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-8" parent="MAg5ZjDrf2CV9s3A7j7s-6" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="Disable Create button.&#xa;Submit to Portal POST /ajax." vertex="1">
+          <mxGeometry height="65" width="210" x="44" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-9" parent="MAg5ZjDrf2CV9s3A7j7s-6" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="Validate staff session,&#xa;bootstrap write permission and CSRF&#xa;in Admin Portal PHP." vertex="1">
+          <mxGeometry height="75" width="210" x="44" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-10" parent="MAg5ZjDrf2CV9s3A7j7s-6" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;" value="Access&#xa;permitted?" vertex="1">
+          <mxGeometry height="75" width="120" x="89" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-11" parent="MAg5ZjDrf2CV9s3A7j7s-6" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="Send request to Backend.&#xa;POST /queues&#xa;Body: {&quot;sk&quot;:&quot;LLB&quot;,&quot;si&quot;:&quot;RTS&quot;}" vertex="1">
+          <mxGeometry height="90" width="210" x="44" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-12" parent="MAg5ZjDrf2CV9s3A7j7s-6" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#FCE8E6;strokeColor=#C75B55;" value="Display error:&#xa;401 Unauthenticated&#xa;403 Access denied" vertex="1">
+          <mxGeometry height="65" width="210" x="44" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-13" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-6" source="MAg5ZjDrf2CV9s3A7j7s-7" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-14" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-6" source="MAg5ZjDrf2CV9s3A7j7s-8" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-15" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-6" source="MAg5ZjDrf2CV9s3A7j7s-9" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-16" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-6" source="MAg5ZjDrf2CV9s3A7j7s-10" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=10;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-11" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-17" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-6" source="MAg5ZjDrf2CV9s3A7j7s-10" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=10;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-12" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="28" y="373" />
+              <mxPoint x="28" y="608" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-18" parent="MAg5ZjDrf2CV9s3A7j7s-6" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;" value="Close pop-up and refresh listing.&#xa;GET /queues" vertex="1">
+          <mxGeometry height="65" width="210" x="34" y="2463" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-19" parent="MAg5ZjDrf2CV9s3A7j7s-6" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#FCE8E6;strokeColor=#C75B55;" value="Display error; re-enable Create&#xa;if permitted. Refresh on 409." vertex="1">
+          <mxGeometry height="70" width="210" x="34" y="2553" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-20" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-1" source="MAg5ZjDrf2CV9s3A7j7s-24" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;dashed=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;orthogonalLoop=1;jettySize=auto;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="MAg5ZjDrf2CV9s3A7j7s-19">
+          <mxGeometry relative="1" x="0.0593" as="geometry">
+            <Array as="points">
+              <mxPoint x="897" y="275" />
+              <mxPoint x="859.9" y="275" />
+              <mxPoint x="859.9" y="2277" />
+              <mxPoint x="333.1" y="2277" />
+              <mxPoint x="333.1" y="2610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-21" parent="MAg5ZjDrf2CV9s3A7j7s-1" style="swimlane;swimlaneCorners=1;startSize=20;html=1;" value="Lane 2" vertex="1">
+          <mxGeometry height="2829" width="1285" x="290" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-22" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;" value="Authenticate the API request&#xa;Validate required fields: sk and si&#xa;Check the SK/SI pair is in ops_sk_label" vertex="1">
+          <mxGeometry height="85" width="400" x="97" y="51" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-23" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;" value="Request valid?" vertex="1">
+          <mxGeometry height="75" width="140" x="227" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-24" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FCE8E6;strokeColor=#C75B55;" value="Return error&#xa;400: Invalid request&#xa;401: Invalid authentication&#xa;403: API access denied (if applicable)&#xa;404: SK/SI not found (if applicable)&#xa;500/503: SQL or internal failure" vertex="1">
+          <mxGeometry height="125" width="245" x="607" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-25" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="Generate queue names (example: LLB / RTS)&#xa;Fanout: Q.VEHICLE.ANPR.LLB.RTS&#xa;Bootstrap: Q.VEHICLE.ANPR.LLB.RTS.BOOTSTRAP&#xa;Response: Q.VEHICLE.ANPR.LLB.RTS.RES&#xa;Vhost: PARAM (configured)&#xa;Load required exchange and binding settings." vertex="1">
+          <mxGeometry height="130" width="440" x="97" y="271" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-26" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MAg5ZjDrf2CV9s3A7j7s-62">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-27" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;align=left;spacingLeft=8;" value="Check RabbitMQ configuration&lt;br&gt;&lt;br&gt;GET /api/exchanges/{vhost}/name&lt;br&gt;Check exchange existence and type:&lt;br&gt;FANOUT = fanout; BOOTSTRAP and RES = topic.&lt;br&gt;&lt;br&gt;Identify missing queues, missing bindings and configuration conflicts." vertex="1">
+          <mxGeometry height="105" width="440" x="97" y="426" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-28" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;" value="Check successful&#xa;and no configuration&#xa;or routing conflicts?" vertex="1">
+          <mxGeometry height="90" width="180" x="227" y="1504" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-29" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FCE8E6;strokeColor=#C75B55;" value="Log RMQ HTTP status and&#xa;sanitized reason, if available.&#xa;409: Routing or queue config conflict&#xa;503: RMQ unavailable / timeout&#xa;500: Other internal / RMQ error&#xa;Return code and sanitized message." vertex="1">
+          <mxGeometry height="125" width="245" x="607" y="1494" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-30" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;" value="All required queues and&#xa;bindings already exist?" vertex="1">
+          <mxGeometry height="85" width="180" x="227" y="1634" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-31" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFF2CC;strokeColor=#C9A64B;" value="Return 409 Conflict.&#xa;All required queues and&#xa;bindings already exist." vertex="1">
+          <mxGeometry height="85" width="245" x="873" y="1634" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-32" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="Create only missing queues.&#xa;PUT /api/queues/{vhost}/{queue}&#xa;Body: {&quot;durable&quot;:true,&quot;auto_delete&quot;:false,&#xa;&quot;arguments&quot;:{&quot;x-queue-type&quot;:&quot;classic&quot;}}&#xa;Stop on first failure." vertex="1">
+          <mxGeometry height="105" width="440" x="97" y="1762" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-33" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;" value="All required queues&#xa;created or present?" vertex="1">
+          <mxGeometry height="85" width="180" x="227" y="1887" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-34" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FCE8E6;strokeColor=#C75B55;" value="Log RMQ HTTP status and sanitized reason.&#xa;Return 409, 500 or 503 as applicable.&#xa;Retain existing and successfully created queues." vertex="1">
+          <mxGeometry height="95" width="245" x="607" y="1882" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-35" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;align=left;spacingLeft=8;" value="Create missing bindings in order:&#xa;Response: BOOTSTRAP → fanout queue&#xa;POST /api/bindings/{vhost}/e/{exchange}/q/{queue}&#xa;Body: {&quot;routing_key&quot;:&quot;&quot;,&quot;arguments&quot;:{}}&#xa;&#xa;EX.PARAMETER.RES&#xa;Binding key: Response queue name.&#xa;EX.PARAMETER.BOOTSTRAP&#xa;Binding key: Bootstrap queue name.&#xa;EX.PARAMETER.FANOUT&#xa;Binding key: Empty string (&quot;&quot;).&#xa;&#xa;Stop on first failure." vertex="1">
+          <mxGeometry height="190" width="440" x="97" y="1997" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-36" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="note;whiteSpace=wrap;html=1;fontSize=10;size=14;" value="First check verifies configuration correctness.&#xa;Second check verifies setup completion.&#xa;Setup conflict checked last so known conflicts are reported explicitly." vertex="1">
+          <mxGeometry height="100" width="245" x="607" y="301" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-37" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-22" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-38" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-23" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=10;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;exitX=1;exitY=0.5;entryX=0;entryY=0.38;" target="MAg5ZjDrf2CV9s3A7j7s-24" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-39" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-23" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=10;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.45454545454545453;entryY=0;" target="MAg5ZjDrf2CV9s3A7j7s-25" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-40" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-25" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-27">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-41" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-28" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=10;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;exitX=1;exitY=0.5;entryX=0;entryY=0.44;" target="MAg5ZjDrf2CV9s3A7j7s-29" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-42" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-28" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=10;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-30" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-43" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-30" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=10;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-31" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-44" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-30" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=10;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-32" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-45" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-32" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-33">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-46" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-33" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=10;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-34" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-47" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-33" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=10;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-35" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-48" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-35" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-49">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-49" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;" value="All required bindings&#xa;created or present?" vertex="1">
+          <mxGeometry height="85" width="180" x="227" y="2244" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-50" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FCE8E6;strokeColor=#C75B55;" value="Log RMQ HTTP status and sanitized reason.&#xa;Return 409, 500 or 503 as applicable.&#xa;Retain queues and successful bindings." vertex="1">
+          <mxGeometry height="95" width="245" x="607" y="2239" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-51" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="Repeat RabbitMQ configuration checks.&#xa;Verify all required queues and bindings&#xa;exist with the correct settings.&#xa;Verify Bootstrap routing leads only&#xa;to the intended queue." vertex="1">
+          <mxGeometry height="95" width="440" x="97" y="2344" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-52" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;" value="Final configuration&#xa;and routing correct?" vertex="1">
+          <mxGeometry height="85" width="180" x="227" y="2454" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-53" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FCE8E6;strokeColor=#C75B55;" value="Log RMQ HTTP status and sanitized reason.&#xa;Return 409, 500 or 503 as applicable.&#xa;Retain queues and successful bindings." vertex="1">
+          <mxGeometry height="95" width="245" x="607" y="2449" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-54" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-49" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=10;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-50" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-55" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-49" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=10;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-51" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-56" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-51" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-52">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-57" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-52" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=10;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-53" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-58" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-52" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=10;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-77" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-59" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MAg5ZjDrf2CV9s3A7j7s-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-60" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;align=left;spacingLeft=8;" value="Check RabbitMQ configuration&lt;br&gt;&lt;br&gt;GET /api/exchanges/{vhost}/name/bindings/source&lt;br&gt;Check for bindings that could route Bootstrap messages to unintended destinations.&lt;br&gt;&lt;br&gt;Identify missing queues, missing bindings and configuration conflicts." vertex="1">
+          <mxGeometry height="105" width="440" x="97" y="1369" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-61" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MAg5ZjDrf2CV9s3A7j7s-66">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-62" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;align=left;spacingLeft=8;" value="Check RabbitMQ configuration&lt;br&gt;&lt;br&gt;GET /api/queues/{vhost}/name&lt;br&gt;Check queue existence and settings:&lt;br&gt;durable, non-exclusive, non-auto-delete and x-queue-type = classic.&lt;br&gt;&lt;br&gt;Identify missing queues, missing bindings and configuration conflicts." vertex="1">
+          <mxGeometry height="125" width="440" x="97" y="561" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-63" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MAg5ZjDrf2CV9s3A7j7s-72">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-64" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;align=left;spacingLeft=8;" value="Check RabbitMQ configuration&lt;br&gt;&lt;br&gt;GET /api/queues/{vhost}/name/bindings&lt;br&gt;Check required exchange, binding key and arguments.&lt;br&gt;&lt;br&gt;Identify missing queues, missing bindings and configuration conflicts." vertex="1">
+          <mxGeometry height="105" width="440" x="97" y="975" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-65" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MAg5ZjDrf2CV9s3A7j7s-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-66" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;" value="Check successful&#xa;and no configuration&#xa;or routing conflicts?" vertex="1">
+          <mxGeometry height="90" width="180" x="227" y="726" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-67" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MAg5ZjDrf2CV9s3A7j7s-64">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-68" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MAg5ZjDrf2CV9s3A7j7s-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-69" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;" value="All required queues and&#xa;bindings already exist?" vertex="1">
+          <mxGeometry height="85" width="180" x="227" y="856" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-70" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-66" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=10;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-69" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-71" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-72" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MAg5ZjDrf2CV9s3A7j7s-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-72" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;" value="Check successful&#xa;and no configuration&#xa;or routing conflicts?" vertex="1">
+          <mxGeometry height="90" width="180" x="227" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-73" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-75" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MAg5ZjDrf2CV9s3A7j7s-60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-74" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-75" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MAg5ZjDrf2CV9s3A7j7s-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-75" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;" value="All required queues and&#xa;bindings already exist?" vertex="1">
+          <mxGeometry height="85" width="180" x="227" y="1244" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-76" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-21" source="MAg5ZjDrf2CV9s3A7j7s-72" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;fontSize=10;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-75" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-77" parent="MAg5ZjDrf2CV9s3A7j7s-21" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#E2F0D9;strokeColor=#6B9B62;" value="Return 201 Created.&#xa;All required queues and bindings&#xa;successfully provisioned." vertex="1">
+          <mxGeometry height="65" width="440" x="97" y="2602" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-78" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-1" source="MAg5ZjDrf2CV9s3A7j7s-53" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;dashed=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;orthogonalLoop=1;jettySize=auto;" target="MAg5ZjDrf2CV9s3A7j7s-19">
+          <mxGeometry relative="1" x="-0.3179" as="geometry">
+            <Array as="points">
+              <mxPoint x="1019.5" y="2691" />
+              <mxPoint x="139" y="2691" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-79" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-1" source="MAg5ZjDrf2CV9s3A7j7s-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MAg5ZjDrf2CV9s3A7j7s-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MAg5ZjDrf2CV9s3A7j7s-80" edge="1" parent="MAg5ZjDrf2CV9s3A7j7s-1" source="MAg5ZjDrf2CV9s3A7j7s-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MAg5ZjDrf2CV9s3A7j7s-18">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
