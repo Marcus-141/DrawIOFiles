@@ -1943,7 +1943,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="OyoxUyivvuu6_iqCMbXj" name="Page-10">
-    <mxGraphModel dx="1318" dy="1820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2438" dy="1646" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1961,7 +1961,7 @@
         <mxCell id="SCd673bbYVeoSmCvkZFR-49" edge="1" parent="1" source="SCd673bbYVeoSmCvkZFR-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SCd673bbYVeoSmCvkZFR-23">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="SCd673bbYVeoSmCvkZFR-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Captures new records/updates from 4.00 pm onwards. Includes INSERT,UPDATE" vertex="1">
+        <mxCell id="SCd673bbYVeoSmCvkZFR-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Captures new records/updates after cutoff. Includes INSERT,UPDATE" vertex="1">
           <mxGeometry height="74" width="135" x="502.5" y="126" as="geometry" />
         </mxCell>
         <mxCell id="SCd673bbYVeoSmCvkZFR-19" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Capture baseline snapshot ofeligible recordsfrom ops_vehicle" vertex="1">
@@ -2043,7 +2043,7 @@
         <mxCell id="Suzchf5OAJDlokOPhrV6-3" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" value="Start&amp;nbsp;" vertex="1">
           <mxGeometry height="30" width="80" x="275" y="-130" as="geometry" />
         </mxCell>
-        <mxCell id="Suzchf5OAJDlokOPhrV6-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Establish ANPR Parameter messaging cutoff at 5.00 p.m." vertex="1">
+        <mxCell id="Suzchf5OAJDlokOPhrV6-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Establish ANPR Parameter messaging cutoff when bootstrap has been started." vertex="1">
           <mxGeometry height="80" width="135" x="247.5" y="-47" as="geometry" />
         </mxCell>
         <mxCell id="Suzchf5OAJDlokOPhrV6-15" edge="1" parent="1" source="Suzchf5OAJDlokOPhrV6-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.582;exitY=0.158;exitDx=0;exitDy=0;exitPerimeter=0;" target="SCd673bbYVeoSmCvkZFR-17">
@@ -2057,9 +2057,6 @@
         </mxCell>
         <mxCell id="Suzchf5OAJDlokOPhrV6-18" edge="1" parent="1" source="SCd673bbYVeoSmCvkZFR-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Suzchf5OAJDlokOPhrV6-17" value="">
           <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="Suzchf5OAJDlokOPhrV6-16" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;E.g., The total of eligible bootstrap record is 50, only 50 will be sent to the bootstrap exchange after the 4.00pm cut off. Any records from 4.00pm onwards will be sent to the fanout exchange. The SI shall only retain the latest information based on the record&#39;s version" vertex="1">
-          <mxGeometry height="124" width="272" x="720" y="406" as="geometry" />
         </mxCell>
         <mxCell id="GfXVSkCBRGlnlv5-7Owl-1" edge="1" parent="1" source="Suzchf5OAJDlokOPhrV6-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="SCd673bbYVeoSmCvkZFR-21">
           <mxGeometry relative="1" as="geometry" />
